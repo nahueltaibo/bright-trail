@@ -62,5 +62,10 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.72.2",
     "vitest": "^5.1.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.0"
+    }
   }
 }
